@@ -104,3 +104,13 @@ python -m unittest discover -s tests -v
 
 
 
+
+## Student API
+- GET /students: View all students.
+- POST /students: Add a student.
+- PUT /students/<id>: Update a student.
+- DELETE /students/<id>: Delete a student.
+- GET /grade?mark=85: Calculate a grade.
+- GET /process?mode=sequential: Run sequential jobs.
+- GET /process?mode=threaded: Run threaded jobs.
+- GET /process?mode=async: Run asynchronous jobs.
